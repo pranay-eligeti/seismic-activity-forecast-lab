@@ -81,7 +81,7 @@ def parse_catalog(raw, start, split, end, magnitude):
                 raise ValueError("Invalid event")
             if not -90 <= lat <= 90 or not -180 <= lon <= 180:
                 raise ValueError("Invalid coordinates")
-        except (TypeError, ValueError, AttributeError):
+        except (TypeError, ValueError, AttributeError, OverflowError):
             stats["invalid"] += 1
             continue
         cell = grid_cell(lat, lon)
@@ -140,7 +140,7 @@ def main():
         if args.usgs and stats["rows"] >= LIMIT:
             raise ValueError("USGS row cap reached; shorten the date window to avoid truncation.")
         result = evaluate(train, test, args.top_k)
-    except (OSError, ValueError) as exc:
+    except (OSError, ValueError, OverflowError, csv.Error) as exc:
         p.exit(2, f"Error: {exc}\n")
     print(provenance)
     print(f"CSV SHA256: {hashlib.sha256(raw).hexdigest()}")
@@ -155,7 +155,7 @@ def main():
     print(f"Top-{args.top_k} holdout event capture: {result['hits']}/{result['test_events']} = {result['capture']:.1%}")
     print(f"Uniform random top-{args.top_k} expected capture: {result['uniform']:.1%}; lift: {result['capture']/result['uniform']:.2f}x")
     print(f"Top cells with >=1 later event: {result['occupied']}/{args.top_k}")
-    print("Activity proxy only; not a calibrated hazard, risk, or exact earthquake prediction.")
+    print("Activity proxy only; not a calibrated hazard or risk estimate, and not earthquake prediction.")
 
 
 if __name__ == "__main__":

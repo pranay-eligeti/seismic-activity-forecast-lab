@@ -51,6 +51,19 @@ f,2024-02-01T00:00:00Z,nan,-125,4,earthquake
         with self.assertRaises(ValueError):
             evaluate(Counter(), Counter({CELLS[0]: 1}))
 
+    def test_cli_reports_hostile_csv_without_traceback(self):
+        with tempfile.TemporaryDirectory(dir=Path(__file__).parent) as folder:
+            path = Path(folder) / "hostile.csv"
+            path.write_text('id,time,latitude,longitude,mag\n"' + "x" * 200_000 + '"\n', encoding="utf-8")
+            run = subprocess.run([sys.executable, "-B", str(Path(__file__).with_name("demo.py")),
+                                  "--csv", str(path)], text=True, capture_output=True)
+            self.assertEqual(run.returncode, 2)
+            self.assertNotIn("Traceback", run.stderr)
+
+    def test_out_of_range_timestamp_is_counted_invalid(self):
+        raw = b"id,time,latitude,longitude,mag\na,9999-12-31T23:00:00-05:00,33,-125,3\n"
+        self.assertEqual(parse_catalog(raw, self.start, self.split, self.end, 3)[2]["invalid"], 1)
+
     def test_sample_is_deterministic(self):
         raw = sample_csv(self.start, self.end)
         self.assertEqual(raw, sample_csv(self.start, self.end))
