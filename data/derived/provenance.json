@@ -1,0 +1,280 @@
+{
+ "source": "USGS ANSS Comprehensive Earthquake Catalog (ComCat), FDSN event web service",
+ "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query",
+ "query": {
+  "starttime": "2000-01-01",
+  "endtime": "2026-12-01",
+  "minlatitude": 32.0,
+  "maxlatitude": 42.0,
+  "minlongitude": -125.0,
+  "maxlongitude": -114.0,
+  "minmagnitude": 2.5,
+  "eventtype": "earthquake",
+  "format": "csv",
+  "orderby": "time-asc",
+  "limit": 20000
+ },
+ "note": "Downloaded in yearly windows; each window's row count was checked against the count API.",
+ "retrieved_utc": "2026-12-27T09:15:02+00:00",
+ "cleaning_audit": {
+  "input_rows": 40231,
+  "invalid": 0,
+  "filtered": 0,
+  "duplicate_ids": 0,
+  "kept": 40231
+ },
+ "magnitude_types": {
+  "ml": 26299,
+  "md": 11112,
+  "mw": 1996,
+  "mlr": 257,
+  "mc": 251,
+  "mh": 216,
+  "mwr": 66,
+  "mb": 28,
+  "ma": 2,
+  "Ml": 2,
+  "unknown": 1,
+  "mww": 1
+ },
+ "review_status": {
+  "reviewed": 39441,
+  "automatic": 790
+ },
+ "raw_files": [
+  {
+   "file": "usgs_2000_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2000-01-01&endtime=2001-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1433,
+   "sha256": "ef8155bfb2e8f3d094e098029194785fc7343d97bc0a496eecb883996f053e6d"
+  },
+  {
+   "file": "usgs_2001_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2001-01-01&endtime=2002-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1364,
+   "sha256": "c8afa2fe6ddd4077eed0ed79ef7d1e552efd0584f345ed30fbc4831e5cec7949"
+  },
+  {
+   "file": "usgs_2002_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2002-01-01&endtime=2003-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1196,
+   "sha256": "e61e8894cd73c95b81ed0c01966e88cbe496f8e729466bc80d9d88e0aa1e3857"
+  },
+  {
+   "file": "usgs_2003_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2003-01-01&endtime=2004-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1518,
+   "sha256": "e47a3d5ef37737b42f968e50fb4a6f91083ca6992401a353fa89157571421e4c"
+  },
+  {
+   "file": "usgs_2004_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2004-01-01&endtime=2005-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1527,
+   "sha256": "8a6790a9673c24898e5833c664a95f4691f965f9fea1d22ce386b50e8f6d184f"
+  },
+  {
+   "file": "usgs_2005_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2005-01-01&endtime=2006-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1120,
+   "sha256": "2d7e7056cc06d7001af373ab3e65af3dd17592d7fce31235153cfa15ae92aaa9"
+  },
+  {
+   "file": "usgs_2006_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2006-01-01&endtime=2007-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1024,
+   "sha256": "8c4dc4a2bbda1cd1562f8e435810e6bfe2b1b0c63178f20a888a9304939299a4"
+  },
+  {
+   "file": "usgs_2007_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2007-01-01&endtime=2008-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 943,
+   "sha256": "6675164a26138dd8d1ad2a8747379c0d3e4fd32c96eae12ef821f2d7aa6090b9"
+  },
+  {
+   "file": "usgs_2008_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2008-01-01&endtime=2009-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1637,
+   "sha256": "8def727dfb30e22cd1f57496ff92018c13583f9c821f6be7bb639bfcf5410ebd"
+  },
+  {
+   "file": "usgs_2009_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2009-01-01&endtime=2010-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1126,
+   "sha256": "2c3dae03dbd0d8bcf7698ff478c69da8abcc4d49ab6593c67e447c4af1c17dcc"
+  },
+  {
+   "file": "usgs_2010_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2010-01-01&endtime=2011-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 4700,
+   "sha256": "e660f8a8423bc31b2d2ffb82bd7cec91d8777c847f144fa48a17e478c92f1b25"
+  },
+  {
+   "file": "usgs_2011_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2011-01-01&endtime=2012-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1298,
+   "sha256": "c314b8bad92de1edc0d86f53477eafe031875e1f0b6e3bb5c92b00f41bd2f98c"
+  },
+  {
+   "file": "usgs_2012_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2012-01-01&endtime=2013-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1104,
+   "sha256": "8f95e471105f45431783bee16a204f269053de702caac33b58618373312e6ae4"
+  },
+  {
+   "file": "usgs_2013_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2013-01-01&endtime=2014-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1086,
+   "sha256": "4ea46a86916ffc71b46e5282f619398f518d976735a92f59291a7fd40d70fc46"
+  },
+  {
+   "file": "usgs_2014_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2014-01-01&endtime=2015-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1363,
+   "sha256": "95fdd6870598267aee2a8eb125cb6a4d3c0652ff6aef4b74a14a4bbc496710dd"
+  },
+  {
+   "file": "usgs_2015_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2015-01-01&endtime=2016-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1166,
+   "sha256": "f694de545749dc5d37e1ea921bc3dc9f4f78b56dc5589188a02af39792df2093"
+  },
+  {
+   "file": "usgs_2016_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2016-01-01&endtime=2017-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1037,
+   "sha256": "27322f69bc32d6809f9ef6a87fc918b4c9e8999f034f9fe3b52cc807fc30bd9b"
+  },
+  {
+   "file": "usgs_2017_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2017-01-01&endtime=2018-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 918,
+   "sha256": "52cef0bd41a5bbf501c9ea6f70d48a355ebdb6127b89d4659808c77f360471b1"
+  },
+  {
+   "file": "usgs_2018_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2018-01-01&endtime=2019-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 798,
+   "sha256": "0395e95760743a5e2865bfa9a234076923c5fa614d1a805bbb64fa63786cb69b"
+  },
+  {
+   "file": "usgs_2019_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2019-01-01&endtime=2020-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 3712,
+   "sha256": "cf0f134125dc72b3864902803c7168c2cfb4720aa0c5fd8209df48a7efd5c608"
+  },
+  {
+   "file": "usgs_2020_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2020-01-01&endtime=2021-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 2703,
+   "sha256": "9654bf091375a8aee01986df5f696ecade890996baaf63848d7800df81c4512f"
+  },
+  {
+   "file": "usgs_2021_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2021-01-01&endtime=2022-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1635,
+   "sha256": "86642b1d51b6456f3d2c6048aee17141f6dcbd5744d1cc174b0045969b442cc6"
+  },
+  {
+   "file": "usgs_2022_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2022-01-01&endtime=2023-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1030,
+   "sha256": "998f385f17a58ec93b22d3f6f704306ba83b207c53480a54b102d49030df23da"
+  },
+  {
+   "file": "usgs_2023_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2023-01-01&endtime=2024-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 972,
+   "sha256": "2d5a5830438603cc5247519c21a620915e29e2cf8ffdb48390119ccd9498ceae"
+  },
+  {
+   "file": "usgs_2024_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2024-01-01&endtime=2025-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1371,
+   "sha256": "e7b8c36c54b390f5874842f5209b8d374d10dd3abf21c69bed59321850310a98"
+  },
+  {
+   "file": "usgs_2025_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2025-01-01&endtime=2026-01-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1224,
+   "sha256": "a97108eeb51d09fb400f13078d66425e3a1af2df84d98d6ab8a6ddd5c5e6f482"
+  },
+  {
+   "file": "usgs_2026_p1.csv",
+   "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2026-01-01&endtime=2026-12-01&minlatitude=32.0&maxlatitude=42.0&minlongitude=-125.0&maxlongitude=-114.0&minmagnitude=2.5&eventtype=earthquake&format=csv&orderby=time-asc&limit=20000&offset=1",
+   "rows": 1226,
+   "sha256": "17afc3943414c134d7877713955f4cb4788a2430a9f9812e301b5add54508b0d"
+  }
+ ],
+ "derived_files": {
+  "cell_month.csv.gz": {
+   "sha256": "0e00f65f965ac28af68b995acc59260090d6b74af5538a2c270481be81bb8491",
+   "rows": 13139
+  },
+  "events_m30.csv.gz": {
+   "sha256": "6fe4a2d991f226ce60e42536972e3c9742016e2ef54ea8a98ba22740cd08a679",
+   "rows": 12534
+  }
+ },
+ "completeness": [
+  {
+   "start": "2000-01-01",
+   "end_exclusive": "2005-01-01",
+   "cumulative_counts": {
+    "0.50": 167779,
+    "0.75": 157793,
+    "1.00": 138948,
+    "1.25": 98987,
+    "1.50": 67726,
+    "1.75": 39680,
+    "2.00": 23530,
+    "2.25": 12813,
+    "2.50": 7038,
+    "2.75": 3800,
+    "3.00": 2078,
+    "3.25": 1080,
+    "3.50": 561
+   },
+   "mc_max_curvature": 1.0
+  },
+  {
+   "start": "2012-01-01",
+   "end_exclusive": "2017-01-01",
+   "cumulative_counts": {
+    "0.50": 201601,
+    "0.75": 150085,
+    "1.00": 106007,
+    "1.25": 69307,
+    "1.50": 45659,
+    "1.75": 27786,
+    "2.00": 16564,
+    "2.25": 9702,
+    "2.50": 5756,
+    "2.75": 3147,
+    "3.00": 1664,
+    "3.25": 950,
+    "3.50": 544
+   },
+   "mc_max_curvature": 0.5
+  },
+  {
+   "start": "2022-01-01",
+   "end_exclusive": "2026-12-01",
+   "cumulative_counts": {
+    "0.50": 178265,
+    "0.75": 146333,
+    "1.00": 103404,
+    "1.25": 64522,
+    "1.50": 43036,
+    "1.75": 26444,
+    "2.00": 16406,
+    "2.25": 9705,
+    "2.50": 5823,
+    "2.75": 3192,
+    "3.00": 1746,
+    "3.25": 1045,
+    "3.50": 608
+   },
+   "mc_max_curvature": 0.75
+  }
+ ]
+}

@@ -4,3 +4,5 @@ runs/
 .env
 *.pyc
 *.db
+# raw public downloads; rebuild with fetch_data.py
+data/raw/
