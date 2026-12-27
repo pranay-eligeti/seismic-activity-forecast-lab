@@ -117,6 +117,10 @@ for real input). See [DEMO.md](DEMO.md) for a 30-second walkthrough.
 - Predicts the occurrence of a recorded M≥3 event, not ground shaking, damage or risk. No faults,
   geodesy or ground-motion model. M≥3 is mostly harmless; this says nothing about large earthquakes.
 - One test period and one region. Cells are equal in degrees, not in area.
+- The bootstrap resamples months as if independent; aftershock sequences span months, so the
+  interval is probably too narrow.
+- Past months come from the catalog as revised by the retrieval date, not as it stood at the time,
+  so a live forecast would have had less accurate inputs.
 - Probabilities are calibrated only on average (mean predicted 0.0359, observed 0.0359); per-bin
   calibration was not examined.
 - The `next_month_ranking` entry in the results is unverified.
