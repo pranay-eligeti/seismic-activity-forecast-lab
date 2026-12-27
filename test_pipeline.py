@@ -8,6 +8,7 @@ from urllib.parse import parse_qs, urlparse
 
 import numpy as np
 import pandas as pd
+from threadpoolctl import threadpool_limits
 
 from run_experiment import DERIVED, experiment, load, split_targets
 from seismic import catalog as cat
@@ -146,7 +147,8 @@ class LeakageAndMetricTests(unittest.TestCase):
         months = pd.period_range("2000-01", periods=120, freq="M")
         splits = {"train": ("2002-01", "2006-12"), "validation": ("2007-01", "2007-12"),
                   "test": ("2008-01", "2009-12")}
-        result = experiment(synthetic_cubes(), months, splits=splits, ks=(10, 44))[0]
+        with threadpool_limits(2):  # thread contention slows this badly on a busy machine
+            result = experiment(synthetic_cubes(), months, splits=splits, ks=(10, 44))[0]
         methods = result["methods"]
         self.assertIn(result["comparison"]["best_model"], ("logistic_regression", "gradient_boosting"))
         self.assertLess(methods["long_term_rate"]["test"]["log_loss"],
